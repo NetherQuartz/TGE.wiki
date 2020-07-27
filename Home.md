@@ -1,15 +1,15 @@
 Welcome to the TGE wiki!
 
 List of classes:
-* GameObject
-* Grid
-* Controls
-* Game
+* [[GameObject | TGE::GameObject]]
+* [[Grid | TGE::Grid]]
+* [[Controls | TGE::Controls]]
+* [[Game | TGE::Game]]
 
 Simple types:
-* Point
-* Colors
+* [[Point | TGE::Point]]
+* [[Colors | TGE::Colors]]
 
 Functions:
-* ColoredOutput
-* ClearScreen
+* [[ColoredOutput | TGE::ColoredOutput]]
+* [[ClearScreen | TGE::ClearScreen]]
