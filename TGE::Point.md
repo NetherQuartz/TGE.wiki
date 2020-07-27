@@ -1,0 +1,1 @@
+Point — struct that represents point or vector in 3-dimensional Cartesian space.
